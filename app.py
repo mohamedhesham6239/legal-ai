@@ -20,7 +20,7 @@ from article_review import approval_label
 
 PROJECT_DIR = Path(__file__).resolve().parent
 UPLOAD_DIR = PROJECT_DIR / "uploads"
-SAMPLE_FILE = PROJECT_DIR / "data" / "القضايا.pdf"
+SAMPLE_FILE = PROJECT_DIR / "data" / "demo_case.txt"
 UPLOAD_TYPES = ["pdf", "png", "jpg", "jpeg", "tif", "tiff", "bmp", "docx", "txt"]
 
 NAVY, GOLD = "#14213D", "#B08D57"
@@ -291,7 +291,7 @@ with st.container(border=True):
     with file_col:
         if source == "ملف تجريبي":
             input_path = SAMPLE_FILE
-            st.caption("ملف القضايا المرفق مع المشروع")
+            st.caption("قضية افتراضية للتجربة — ليست قضية حقيقية")
         else:
             uploaded = st.file_uploader("ارفع مستند القضية", type=UPLOAD_TYPES, key="upload")
             input_path = saved_upload(uploaded) if uploaded else None

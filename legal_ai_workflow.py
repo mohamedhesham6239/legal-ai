@@ -35,7 +35,7 @@ if ENV_FILE.exists():  # optional settings (see .env.example); real environment 
 AGENTS_DIR = PROJECT_DIR / "agents"
 KB_DIR = PROJECT_DIR / "knowledge_base"
 DATASET_XLSX = PROJECT_DIR / "data" / "cassation_commercial_dataset_FINAL_FIXED_4.xlsx"
-CASE_PDF = PROJECT_DIR / "data" / "القضايا.pdf"
+CASE_PDF = PROJECT_DIR / "data" / "demo_case.txt"
 OUTPUT_DIR = PROJECT_DIR / "outputs"
 OUTPUT_DIR.mkdir(exist_ok=True)
 MODELS_DIR = Path(os.environ.get("LEGAL_AI_MODELS_DIR") or PROJECT_DIR / "models")

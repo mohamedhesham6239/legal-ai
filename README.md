@@ -14,6 +14,10 @@ An educational multi-agent legal reasoning system. It reads Arabic case document
 
 ![Architecture](docs/diagrams/architecture.png)
 
+## Project documentation
+
+[Project Documentation — Planning, Stakeholders, Database Design and UI/UX](docs/PROJECT_DOCUMENTATION.md)
+
 ## Features
 
 - Arabic PDF/image OCR and document parsing (DOCX/TXT also supported).

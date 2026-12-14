@@ -6,6 +6,12 @@ An educational multi-agent legal reasoning system. It reads Arabic case document
 
 > Educational demonstration, not legal advice. Use fictional or anonymized documents only. Never upload confidential case files to a public demo; the app writes uploaded documents and generated outputs to local server storage.
 
+## Live demo
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://legal-ai-depi-mh.streamlit.app/)
+
+**[Launch Legal AI](https://legal-ai-depi-mh.streamlit.app/)** — try the fictional sample case or upload an anonymized document.
+
 ![Architecture](docs/diagrams/architecture.png)
 
 ## Features
@@ -27,7 +33,7 @@ python -m streamlit run app.py
 
 ## Deploy on Streamlit Community Cloud
 
-Use `main` as the branch and `app.py` as the entrypoint. Select Python 3.12 if available. `requirements.txt` and `packages.txt` install Python and Linux dependencies. Model downloads may exceed the free hosting memory limits; consult build logs before enabling the existing fallback. A live demo URL will be added after a successful deployment.
+Use `main` as the branch and `app.py` as the entrypoint. Select Python 3.12 if available. `requirements.txt` and `packages.txt` install Python and Linux dependencies. Model downloads may exceed the free hosting memory limits; consult build logs before enabling the existing fallback. The deployed application is available at [Legal AI Live Demo](https://legal-ai-depi-mh.streamlit.app/).
 
 ## Project structure
 

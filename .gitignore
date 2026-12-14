@@ -1,0 +1,17 @@
+.venv/
+models/
+tessdata/
+uploads/
+outputs/rendered_pages/
+__pycache__/
+.env
+
+# Local data and generated artifacts
+outputs/
+.streamlit/secrets.toml
+.env.*
+!.env.example
+.ipynb_checkpoints/
+*.py[cod]
+.pytest_cache/
+.DS_Store
